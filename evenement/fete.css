@@ -1,0 +1,93 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+
+
+html{
+    background-color: #1F1E1E /* #E8E3E3 */;
+}
+
+.conteneur{
+    margin: 10em;
+}
+
+.text_one{
+    color: white;
+    font-family: 'Libre Baskerville';
+    font-size: 2em;
+    font-style: italic;
+}
+
+.mot_user{
+  color: white;
+    margin-left: 2em;
+    font-family: 'DM Serif Text';
+    font-size: 6em;
+}
+
+button{
+    margin: auto;
+}
+
+
+/* Pour le conteneur des feux d'artifices */
+.fireworks_container{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+}
+
+
+
+/* Button : truc pris sur le net, cette fois flemme de faire moi-même */
+.event_feu {
+  align-items: center;
+  background-image: linear-gradient(144deg,#AF40FF, #5B42F3 50%,#00DDEB);
+  border: 0;
+  border-radius: 8px;
+  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+  box-sizing: border-box;
+  color: #FFFFFF;
+  display: flex;
+  font-family: Phantomsans, sans-serif;
+  font-size: 20px;
+  justify-content: center;
+  line-height: 1em;
+  max-width: 100%;
+  min-width: 140px;
+  padding: 3px;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.event_feu:active,
+.event_feu:hover {
+  outline: 0;
+}
+
+.event_feu span {
+  background-color: rgb(5, 6, 45);
+  padding: 16px 24px;
+  border-radius: 6px;
+  width: 100%;
+  height: 100%;
+  transition: 300ms;
+}
+
+.event_feu:hover span {
+  background: none;
+}
+
+@media (min-width: 768px) {
+  .event_feu {
+    font-size: 24px;
+    min-width: 196px;
+  }
+}
